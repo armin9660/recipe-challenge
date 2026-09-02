@@ -54,6 +54,7 @@ span{
 }
 .time-header{
     color: var(--Rose800);
+    margin-bottom: 1rem;
 }
 
 .section-header{
