@@ -28,7 +28,7 @@ CSS
 ![](./assets/images/index%20css%20screenshot.png)
 
 ### Links
-Visit Live website:[Recipe Page](armin9660.github.io/recipe-challenge/)
+Visit Live website:[Recipe Page](https://armin9660.github.io/recipe-challenge/)
 
 ## My Process
 
